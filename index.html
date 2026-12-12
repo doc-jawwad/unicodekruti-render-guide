@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Test-Paragraph Habit That Saves Exam and Office Submissions</title>
+<meta name="description" content="Convert one paragraph, check it properly, and only then trust the whole document.">
+<style>body{font-family:system-ui,Arial,sans-serif;line-height:1.6;color:#222;max-width:760px;margin:0 auto;padding:20px}h1{font-size:1.9rem;line-height:1.25}h2{font-size:1.3rem;margin-top:2rem}h3{font-size:1.1rem;margin-top:1.5rem}.subtitle{color:#555;font-style:italic}table{border-collapse:collapse;width:100%;margin:1rem 0}th,td{border:1px solid #bbb;padding:8px;text-align:left}th{background:#f2f2f2}code{font-family:monospace;background:#f2f2f2;padding:0 3px}a{color:#0645ad}</style>
+</head>
+<body>
+<h1>The Test-Paragraph Habit That Saves Exam and Office Submissions</h1>
+<p class="subtitle">Convert one paragraph, check it properly, and only then trust the whole document.</p>
+<p>Most Unicode to KrutiDev failures in exam and office work are not conversion failures. They are workflow failures. Somebody converts a long file in one paste, submits it, and only later discovers a broken conjunct, a wrong name or a number that did not survive. By then it is too late to tell where the fault entered. A test-paragraph habit prevents that, and it costs only a few minutes.</p>
+<p>First, the mental model. Unicode stores Hindi as Devanagari code points, which is why Mangal, Kokila, Nirmala UI and Noto Sans Devanagari can all show the same paragraph on phones, in browsers and in Word. KrutiDev stores Hindi as remapped ASCII: भारत as <code>Hkkjr</code>, हिन्दी as <code>fgUnh</code>, कार्य as <code>dk;Z</code> and शिक्षा as <code>f&#x27;k{kk</code>. That storage only reads as Hindi when a KrutiDev font is applied. Conversion rebuilds the encoding. It is not translation, and it is not a font swap.</p>
+<h2>Read the instruction before you convert</h2>
+<p>Confirm exactly what your task requires: which KrutiDev font the instruction names, and in what form the file must be submitted. Exam notices, office instructions and portal guidance are the authority, not what a colleague did last time. Keep your Unicode source untouched in its own file and work on a copy, so you can always compare a doubtful word against the original.</p>
+<p>This matters for CPCT and UPSSSC candidates, government typists, and DTP and court staff alike. In all of those settings, the submitted file is judged as it opens in the required setup, not as it looked on the computer where it was typed.</p>
+<h2>The test paragraph, step by step</h2>
+<p>Choose one representative paragraph, ideally containing a short i matra, a reph, a conjunct, a proper name and a number. Paste it into a <a href="https://unicodekruti.com/">Unicode to KrutiDev converter</a>, copy the output into Word, apply the required KrutiDev font, and read the result slowly as Hindi, out loud if that helps.</p>
+<p>Check three things. First, the words are the same words as the Unicode original. Second, matras and half letters sit where they should, remembering that in KrutiDev storage हिन्दी is held as <code>fgUnh</code> and कार्य as <code>dk;Z</code>, with some pieces in visual order. Third, names, dates, roll numbers and other figures survived character by character.</p>
+<p>Only when that paragraph passes should you convert the rest, and even then, convert in sections. Headings, tables and numbered lists are easier to keep in place a few paragraphs at a time. If a section fails, you know exactly where the problem is, instead of hunting through a whole document.</p>
+<h2>The final check before submission</h2>
+<p>Open the converted file once more with the required font applied. Read the first and last pages, plus any page containing a table. Check proper names and numbers separately from ordinary prose, because eyes glide over familiar words and miss altered digits. If the Hindi also needs to travel to a phone or browser, send the Unicode version for that purpose and keep the KrutiDev version for the system that asked for it. One document, two encodings, each used where it belongs.</p>
+<p>Do not submit output you have only seen without the font. English-looking letters are expected KrutiDev storage, but submitting them unviewed means submitting unchecked work. And do not assume every legacy font is KrutiDev: Devlys, Chanakya and Shree-Lipi are not Unicode and use different mappings.</p>
+<h2>Frequently asked questions</h2>
+<h3>Can I just change the font in Word to KrutiDev?</h3>
+<p>No. Changing the font name does not change the stored characters, so Unicode text in a KrutiDev font becomes a jumble.</p>
+<h3>Does my source font matter?</h3>
+<p>Not if the source is Unicode. Mangal, Kokila and Nirmala UI share the same code points and convert in the same way.</p>
+<h3>Why convert in sections instead of all at once?</h3>
+<p>A small checked section proves the method first and makes any later problem easy to find and fix.</p>
+<h3>Should I keep the Unicode original?</h3>
+<p>Yes. It is your comparison copy, your safety copy, and the version that opens anywhere.</p>
+</body>
+</html>
